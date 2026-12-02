@@ -1,0 +1,25 @@
+{
+  "name": "stock_note",
+  "version": "1.0.0",
+  "description": "Local investment notes",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "check": "node --check static/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dompurify": "3.4.16",
+    "marked": "18.0.14",
+    "turndown": "7.2.4",
+    "turndown-plugin-gfm": "1.0.2"
+  },
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

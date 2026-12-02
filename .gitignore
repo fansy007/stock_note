@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+
+# Node.js and browser test output
+node_modules/
+test-results/
+playwright-report/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Runtime uploads and local test input
+/uploads/*
+!/uploads/.gitkeep
+/tests/bank.txt

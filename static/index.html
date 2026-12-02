@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8f5"><title>笺 · Stock Note</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/style.css">
+<script src="/static/vendor/marked.js" defer></script><script src="/static/vendor/purify.js" defer></script>
+<script src="/static/vendor/turndown.js" defer></script><script src="/static/vendor/gfm.js" defer></script>
+<script src="/static/files.js" defer></script><script src="/static/app.js" defer></script>
+</head>
+<body>
+<aside id="sidebar">
+<a class="brand" href="#"><span class="brand-mark">笺</span><span>Stock Note<small>投资 · 思考 · 日常</small></span></a>
+<div id="note-navigation">
+<button class="primary new-note" data-action="new"><span>＋</span> 写一篇笔记 <kbd>N</kbd></button>
+<nav id="nav" aria-label="笔记导航"></nav>
+<div class="sidebar-heading">笔记文件夹 <button data-action="new-folder" aria-label="新建文件夹" title="新建文件夹">＋</button></div><nav id="folder-nav" aria-label="文件夹"></nav>
+<div class="sidebar-heading">文件目录 <button data-file-action="create" aria-label="新建文件目录" title="新建文件目录">＋</button></div><nav id="file-folder-nav" aria-label="文件目录"></nav>
+<div class="sidebar-heading">标签 <span id="tag-count"></span></div><div id="tag-nav" class="tag-nav"></div>
+</div>
+<div class="sidebar-bottom"><span class="avatar">海</span><div>海宁的笔记<small>让每一次思考，有迹可循。</small></div></div>
+</aside>
+<nav class="mobile-file-navigation" aria-label="文件目录导航"><select id="file-switcher" aria-label="切换文件目录"><option value="">文件目录</option></select><button class="secondary" data-file-action="create" aria-label="新建文件目录">＋</button></nav>
+<main id="main"><div class="initial-loading">正在打开笔记…</div></main>
+<dialog id="dialog" aria-label="笔记操作"><div id="dialog-content"></div></dialog>
+<dialog id="lightbox" aria-label="查看图片"><button class="lightbox-close" aria-label="关闭图片">×</button><img alt="图片大图"></dialog>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="image-file" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
+<input type="file" id="directory-file-input" aria-label="选择要上传的文件" multiple hidden>
+</body></html>
